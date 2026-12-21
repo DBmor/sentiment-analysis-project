@@ -1,0 +1,3 @@
+model,misspell_f1_macro,noisy_f1_macro,short_f1_macro,long_f1_macro,negation_flip_rate,mixed_expected_neutral_acc
+ml_tfidf_logreg,0.9948307988219031,0.9896584896584897,1.0,1.0,0.6,1.0
+dl_bilstm,0.9950914045440601,0.9230741771971157,1.0,1.0,0.4,1.0

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Hugging Face / caches / large local artifacts
+data/hf_home/
+data/hf_cache/
+reports/transformer_checkpoints/
+
+# Optional: keep generated model binaries out of git if large
+# models/

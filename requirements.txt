@@ -1,0 +1,30 @@
+# Data handling
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+scipy
+joblib
+
+# NLP
+nltk
+regex
+
+# Visualization
+matplotlib
+seaborn
+
+# Deep Learning
+torch
+
+# Transformers
+transformers
+datasets
+accelerate
+tokenizers
+
+# Utilities
+tqdm
+jupyter
+ipykernel

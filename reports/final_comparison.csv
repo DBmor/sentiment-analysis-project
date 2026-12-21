@@ -1,0 +1,3 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,f1_negative,f1_neutral,f1_positive,inference_seconds,n_params
+ml_tfidf_logreg,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.054,606
+dl_bilstm,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.89,256991
